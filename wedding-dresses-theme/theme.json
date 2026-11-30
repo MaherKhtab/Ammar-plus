@@ -1,0 +1,107 @@
+{
+  "$comment": "Theme & terminology for the wedding-dress rental and sale app, built on the Parts Hub platform. Values only: the app reads them at start-up. Colors are hex; sizes in logical pixels.",
+  "version": 1,
+  "brand": {
+    "name": { "ar": "فستاني", "en": "Fustani" },
+    "tagline": { "ar": "فستان العمر، للإيجار أو الشراء", "en": "The dress of a lifetime, to rent or to own" },
+    "note": "Placeholder name: replace with the client's chosen brand before release."
+  },
+
+  "colors": {
+    "primary": "#8C5A6B",
+    "primary_dark": "#5E3A47",
+    "accent_gold": "#C2A06B",
+    "background": "#FBF7F4",
+    "surface": "#FFFFFF",
+    "surface_blush": "#F4E7E6",
+    "text": "#2B2326",
+    "text_muted": "#7A6C70",
+    "border": "#E8DCD8",
+    "success": "#5E8C6A",
+    "warning": "#C08A3E",
+    "danger": "#B4545A",
+    "badge_rent": "#8C5A6B",
+    "badge_sale": "#C2A06B"
+  },
+
+  "typography": {
+    "ar": { "display": "Amiri", "body": "IBM Plex Sans Arabic" },
+    "en": { "display": "Cormorant Garamond", "body": "Inter" },
+    "scale": { "display": 32, "title": 22, "subtitle": 17, "body": 15, "caption": 12 },
+    "display_letter_spacing": 0.2
+  },
+
+  "shape": {
+    "radius_card": 18,
+    "radius_button": 28,
+    "radius_image": 14,
+    "image_aspect": "3:4",
+    "card_shadow": "0 6px 24px rgba(94, 58, 71, 0.08)"
+  },
+
+  "motion": {
+    "duration_ms": 220,
+    "easing": "cubic-bezier(0.2, 0, 0, 1)",
+    "respect_reduced_motion": true
+  },
+
+  "terminology": {
+    "$comment": "Platform term -> the word the user sees. Keys match the Parts Hub screens.",
+    "product":        { "ar": "فستان", "en": "Dress" },
+    "products":       { "ar": "الفساتين", "en": "Dresses" },
+    "merchant":       { "ar": "أتيليه", "en": "Atelier" },
+    "merchants":      { "ar": "الأتيليهات", "en": "Ateliers" },
+    "workshop":       { "ar": "مشغل خياطة وتعديل", "en": "Tailoring studio" },
+    "client":         { "ar": "العروس", "en": "Bride" },
+    "tender":         { "ar": "طلب تفصيل", "en": "Custom design request" },
+    "bid":            { "ar": "عرض تصميم", "en": "Design offer" },
+    "marketplace":    { "ar": "المعرض", "en": "Showroom" },
+    "brand":          { "ar": "المصمم", "en": "Designer" },
+    "stock":          { "ar": "متاح للحجز", "en": "Available to book" },
+    "order":          { "ar": "حجز", "en": "Booking" },
+    "car":            { "ar": "المقاسات", "en": "Measurements" },
+    "ai_assistant":   { "ar": "مستشارة الإطلالة", "en": "Style advisor" }
+  },
+
+  "sections": [
+    { "key": "bridal",      "ar": "فساتين الزفاف",       "en": "Wedding gowns",      "icon": "dress" },
+    { "key": "engagement",  "ar": "فساتين الخطوبة",      "en": "Engagement dresses", "icon": "ring" },
+    { "key": "henna",       "ar": "فساتين الحناء",        "en": "Henna night",        "icon": "flower" },
+    { "key": "evening",     "ar": "سهرة ووصيفات",        "en": "Evening & bridesmaids", "icon": "sparkle" },
+    { "key": "accessories", "ar": "الطرحة والإكسسوارات", "en": "Veils & accessories", "icon": "crown" }
+  ],
+
+  "listing": {
+    "modes": ["rent", "sale", "rent_or_sale"],
+    "fields": [
+      { "key": "size",           "ar": "المقاس",             "en": "Size",              "type": "select", "options": ["XS", "S", "M", "L", "XL", "XXL", "custom"] },
+      { "key": "silhouette",     "ar": "القَصّة",             "en": "Silhouette",        "type": "select", "options": ["a_line", "ball_gown", "mermaid", "sheath", "empire"] },
+      { "key": "fabric",         "ar": "القماش",              "en": "Fabric",            "type": "text" },
+      { "key": "color",          "ar": "اللون",               "en": "Color",             "type": "text" },
+      { "key": "condition",      "ar": "الحالة",              "en": "Condition",         "type": "select", "options": ["new", "worn_once", "worn"] },
+      { "key": "rent_price_day", "ar": "سعر الإيجار لليوم",   "en": "Rent per day",      "type": "money", "mode": "rent" },
+      { "key": "deposit",        "ar": "التأمين المسترد",     "en": "Refundable deposit","type": "money", "mode": "rent" },
+      { "key": "min_rent_days",  "ar": "أقل مدة إيجار (أيام)", "en": "Minimum rent (days)", "type": "integer", "mode": "rent" },
+      { "key": "alterations",    "ar": "التعديل متاح",        "en": "Alterations available", "type": "boolean" }
+    ],
+    "booking": {
+      "fitting_appointment": true,
+      "buffer_days_between_rentals": 2,
+      "cleaning_included": true,
+      "calendar_blocks_rented_dates": true
+    }
+  },
+
+  "imagery": {
+    "photo_aspect": "3:4",
+    "min_photos": 3,
+    "recommended": { "ar": "صورة أمامية وخلفية وقريبة للتطريز، بإضاءة نهارية وخلفية فاتحة", "en": "Front, back and a close-up of the embroidery, in daylight on a light background" }
+  },
+
+  "subscriptions": {
+    "$comment": "Same three audiences as Parts Hub, renamed.",
+    "client":   { "ar": "العروس",     "en": "Bride" },
+    "workshop": { "ar": "مشغل الخياطة", "en": "Tailoring studio" },
+    "merchant": { "ar": "الأتيليه",    "en": "Atelier" }
+  }
+}
